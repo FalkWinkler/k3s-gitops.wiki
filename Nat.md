@@ -1,0 +1,1 @@
+- https://kyouuma.blogspot.com/2020/05/4-node-kubernetes-cluster-behind.html
